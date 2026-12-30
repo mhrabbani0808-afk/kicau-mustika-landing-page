@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kicau Mustika — Koleksi burung kicau rawatan rumahan yang sehat, terawat, dan siap pantau langsung.">
+  <title>Kicau Mustika | Koleksi Burung Kicau Rumahan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#beranda">Langsung ke konten</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Kicau Mustika">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="20" height="20" fill="none">
+            <path d="M4 21c5-2 9-6 11-12 2-3 4-4 8-3-1 2-2 3-1 4-1 7-6 12-14 13l-4-2Z" fill="currentColor"/>
+            <path d="M22 6l3 1-3 2" stroke="#E0A83B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Kicau Mustika</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Buka menu navigasi"
+        aria-controls="navMenu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="navMenu" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#jenis-burung" class="nav-link">Jenis Burung</a></li>
+          <li><a href="#keunggulan" class="nav-link">Keunggulan</a></li>
+          <li><a href="#review" class="nav-link">Review</a></li>
+          <li><a href="#kontak" class="nav-link nav-link-cta">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <img
+            class="hero-img"
+            src="images/kandang.jpg"
+            alt="Foto utama koleksi burung kicau rawatan rumahan Kicau Mustika"
+            width="1280"
+            height="960"
+            loading="eager"
+          >
+          <div class="hero-overlay">
+            <div class="hero-text">
+              <p class="hero-tag">Rawatan Rumahan &bull; Siap Pantau Langsung</p>
+              <h1>Koleksi Burung Kicau Sehat &amp; Terawat dari Rumah</h1>
+              <p class="hero-desc">
+                Pilihan burung harian dengan pakan terjaga, kandang bersih, dan video bunyi asli tanpa editan.
+              </p>
+              <div class="hero-actions">
+                <a href="#jenis-burung" class="btn btn-light">Lihat Aneka Burung</a>
+                <a href="#kontak" class="btn btn-ghost">Hubungi Kami</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="jenis-burung">
+      <div class="container">
+        <div class="section-head center">
+          <h2>Aneka Jenis Burung</h2>
+          <p>Klik salah satu kartu burung di bawah untuk melihat detail singkat perawatan dan perkiraan harga.</p>
+        </div>
+
+        <div class="bird-grid" id="birdGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="keunggulan">
+      <div class="container">
+        <div class="section-head center">
+          <h2>Keunggulan Kami</h2>
+          <p>Sederhana, jujur apa adanya, dan burung dirawat sendiri setiap hari.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-num">01</span>
+            <h3>Rawatan Harian Rutin</h3>
+            <p>Pengembunan pagi, penjemuran secukupnya, dan pembersihan kandang dilakukan rutin agar burung tetap sehat dan tenang.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">02</span>
+            <h3>Video Bunyi Asli</h3>
+            <p>Calon pembeli bisa meminta rekaman suara terbaru sesuai burungnya sebelum memutuskan datang atau memesan.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">03</span>
+            <h3>Pantau &amp; Tanya Langsung</h3>
+            <p>Bebas cek langsung bulu, kaki, nafsu makan, serta setelan harian di rumah agar lebih mantap saat memilih.</p>
+          </article>
+        </div>
+
+        <div class="faq-box">
+          <h3 class="faq-heading">Pertanyaan Singkat</h3>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-1">
+                <span>Apakah bisa pantau langsung ke rumah?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-1" hidden>
+                <p>Bisa. Silakan isi form kontak di bawah atau hubungi nomor yang tertera untuk mengatur jadwal kunjungan.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-2">
+                <span>Apakah harga sudah termasuk sangkar?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-2" hidden>
+                <p>Harga standar adalah burung saja. Jika ingin sekaligus dengan sangkar harian, bisa disampaikan lewat pesan.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-3">
+                <span>Apakah cocok untuk pemula?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-3" hidden>
+                <p>Cocok. Semua burung sudah terbiasa pakan harian dan kami bagikan panduan singkat perawatannya.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="review">
+      <div class="container">
+        <div class="section-head split-line">
+          <h2>Review</h2>
+          <p class="trust-inline">Rawatan Rumahan &bull; 40+ Pembeli Puas &bull; Video Asli Tanpa Filter</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <p class="stars" aria-label="Rating 5 dari 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              &ldquo;Burung sehat, aktif, dan langsung mau makan waktu sampai rumah. Dijelaskan juga cara rawatan hariannya.&rdquo;
+            </blockquote>
+            <footer>
+              <strong>Arif Prasetyo</strong>
+              <span>Merak</span>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <p class="stars" aria-label="Rating 5 dari 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              &ldquo;Kondisi burung sesuai video yang dikirim. Enak diajak ngobrol dulu sebelum datang pantau ke lokasi.&rdquo;
+            </blockquote>
+            <footer>
+              <strong>Hendra Gunawan</strong>
+              <span>Tangerang</span>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <p class="stars" aria-label="Rating 5 dari 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              &ldquo;Cocok buat klangenan di teras rumah. Bunyinya rajin pagi sore dan kandang waktu dicek juga bersih.&rdquo;
+            </blockquote>
+            <footer>
+              <strong>Dimas Saputra</strong>
+              <span>Jakarta Barat</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="kontak">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Hubungi Kami</h2>
+          <p class="contact-lead">Kontak :</p>
+          <p class="contact-desc">
+            Ingin tanya harga pas, minta video bunyi terbaru, atau janjian pantau langsung? Silakan hubungi lewat kontak di bawah atau kirim pesan melalui form di samping.
+          </p>
+
+          <dl class="contact-list">
+            <div>
+              <dt>WhatsApp</dt>
+              <dd>0812-3456-7890 <span class="muted">(Pak Eko)</span></dd>
+            </div>
+            <div>
+              <dt>Lokasi</dt>
+              <dd>Balaraja, Kab. Tangerang</dd>
+            </div>
+            <div>
+              <dt>Jam Pantau</dt>
+              <dd>Setiap hari, 08.00 &ndash; 17.00 WIB</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama kamu" autocomplete="name" required>
+            <small class="error-msg" id="errorNama" aria-live="polite"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="noWa">No. WhatsApp</label>
+            <input type="tel" id="noWa" name="noWa" placeholder="Contoh: 081234567890" autocomplete="tel" inputmode="numeric" required>
+            <small class="error-msg" id="errorNoWa" aria-live="polite"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="pesan">Pesan / Burung yang Diminati</label>
+            <textarea id="pesan" name="pesan" rows="3" placeholder="Contoh: Mau tanya Kenari atau Lovebird dan jadwal pantau hari Minggu." required></textarea>
+            <small class="error-msg" id="errorPesan" aria-live="polite"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+          <p class="form-note">Simulasi formulir di sisi browser (tanpa backend/database).</p>
+
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+            <strong>Pesan berhasil dikirim !</strong>
+            <p id="formSuccessText"></p>
+            <button type="button" class="btn btn-outline btn-sm" id="resetFormBtn">Kirim Pesan Lain</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Kicau Mustika. Rawatan Burung Rumahan.</p>
+      <ul class="footer-links">
+        <li><a href="#jenis-burung">Jenis Burung</a></li>
+        <li><a href="#keunggulan">Keunggulan</a></li>
+        <li><a href="#review">Review</a></li>
+        <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="birdModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup detail burung">&times;</button>
+      <div class="modal-media">
+        <img id="modalImage" src="images/WhatsApp Image 2026-12-29 at 00.41.30.jpg" alt="Foto detail burung koleksi Kicau Mustika" width="736" height="981">
+      </div>
+      <div class="modal-body">
+        <span class="modal-status" id="modalStatus">Siap Pantau</span>
+        <h2 id="modalTitle">Nama Burung</h2>
+        <p class="modal-price" id="modalPrice">Rp0</p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <dl class="modal-specs" id="modalSpecs"></dl>
+        <button type="button" class="btn btn-primary btn-full" id="modalAskBtn">Tanya Burung Ini</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
